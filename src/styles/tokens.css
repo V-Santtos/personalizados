@@ -1,0 +1,27 @@
+/* Tokens — ÚNICO lugar com valor de cor, fonte e raio. O cenário repete o fundo das fotos. */
+@theme {
+  --color-cenario: #dac3b4;
+  --color-cenario-claro: #ecdccf;
+  --color-papel: #f8f3ee;
+  --color-tinta: #2c211d;
+  --color-tinta-suave: #6e5a50;
+  --color-risco: #d9c9bd;
+  --color-sombra-perto: rgb(48 30 18 / 0.5);
+  --color-sombra-longe: rgb(48 30 18 / 0.38);
+
+  --color-background: var(--color-papel);
+  --color-foreground: var(--color-tinta);
+
+  --radius-etiqueta: 3px;
+  --ease-tecido: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+@theme inline {
+  --font-sans: var(--next-font-sans);
+  --font-display: var(--next-font-display);
+  --font-script: var(--next-font-script);
+  --font-bordado: var(--next-font-bordado);
+  /* cor escolhida pela noiva: definida em tempo real na seção */
+  --color-tom: var(--tom);
+  --color-sobre-tom: var(--sobre-tom);
+}

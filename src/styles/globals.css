@@ -1,0 +1,5 @@
+/* SÓ @import. A ordem é comportamento: tailwind → tokens → base → utilities → animations. */
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css";
+@import "./utilities.css";

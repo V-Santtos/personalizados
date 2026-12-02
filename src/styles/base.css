@@ -1,0 +1,6 @@
+/* Estilo base do documento — sem valor solto, só tokens. */
+@layer base {
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}

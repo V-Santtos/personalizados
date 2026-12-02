@@ -1,0 +1,1 @@
+export { Personalizador } from "./Personalizador";
